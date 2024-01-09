@@ -1,0 +1,2 @@
+# Welcome to the flutter_qr_label wiki!
+This is an app I made for labeling objects with qr codes. When I started meal prepping, I would add some tap onto my containers and write down how much of each food was inside of them. However I always had to reapply the tap and rewrite what was it in everytime I reused them. Thats where I got the idea to create this app, by simplying tapping a laminated qrcode onto my food containers, I can scan it to see what food was in it, and I can edit the data whenever I want to reuse them. 
